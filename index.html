@@ -70,7 +70,7 @@
             <dl class="fields">
               <div><dt>1</dt><dd>Un numéro <small class="mono">US1.1, US3.7, …</small></dd></div>
               <div><dt>2</dt><dd>Un nom</dd></div>
-              <div><dt>3</dt><dd>Une accroche <span class="opt">(si applicable)</span></dd></div>
+              <div><dt>3</dt><dd>Une accroche <span class="opt">(En tant que...)</span></dd></div>
               <div><dt>4</dt><dd>Une description détaillée <small>issue du travail réalisé avec Franck Labille</small></dd></div>
             </dl>
           </article>
@@ -82,7 +82,7 @@
         <h3>Compiler dans un document PDF</h3>
         <ul class="list">
           <li>L’ensemble (Epics et US) est compilé dans un <strong>document PDF</strong>.</li>
-          <li>Le document est à déposer sur <strong>Moodle</strong>.</li>
+          <li>Le document est à déposer sur <strong>Moodle</strong> avant le <strong>vendredi 18 décembre à 17h30</strong>.</li>
         </ul>
         <div class="callout info">
           <span class="tag">Engagement</span>
@@ -96,6 +96,7 @@
           <li>Utilisez le <strong>nouveau Kanban créé par l’enseignant</strong> pour votre équipe.</li>
           <li>Créez <strong>toutes les Epics</strong>.</li>
           <li>Créez <strong>toutes les US</strong>, en y recopiant leurs descriptions, avec l’Epic correspondante en <strong>tâche parente</strong>.</li>
+          <li>Faites <strong>valider les US</strong> par Mme Moreira, qui les passera au statut <strong>US Backlog</strong>.</li>
         </ul>
         <div class="tree" aria-label="Organisation des tickets dans le Kanban">
           <div class="row"><span class="pill epic">E1</span><span>Epic <span class="note">· créée avant la réalisation</span></span></div>
@@ -144,7 +145,7 @@
 
       <div class="callout info">
         <span class="tag">À retenir</span>
-        <p>Seul le rendez-vous d’avancement permet de faire passer une US de «&nbsp;terminée&nbsp;» à «&nbsp;validée&nbsp;».</p>
+        <p>Seul le rendez-vous d’avancement permet de faire passer une US de «&nbsp;A valider client&nbsp;» à «&nbsp;Productlog&nbsp;».</p>
       </div>
     </section>
 
@@ -160,10 +161,21 @@
         <h3>Déroulé</h3>
         <ul class="list">
           <li>Présentation des <strong>US terminées</strong>.</li>
-          <li>Passage à <strong>validées</strong> si tout est OK.</li>
+          <li>Passage au statut <strong>Productlog</strong> si tout est OK.</li>
           <li>Création de <strong>bugs</strong> s’il faut retravailler certains aspects.</li>
           <li>Présentation d’un <strong>rapport ou d’un graphique</strong> indiquant le <strong>nombre d’heures passées par membre</strong>.</li>
         </ul>
+      </div>
+
+      <div class="block" id="redmine-temps">
+        <h3>Obtenir le temps passé par membre dans Redmine</h3>
+        <p>Ouvrez l’onglet <strong>Temps passé</strong> du projet, puis le sous-onglet <strong>Rapport</strong>.</p>
+        <ol class="steps">
+          <li>Réglez le filtre <strong>Date</strong> en haut de la page sur la période écoulée depuis le dernier rendez-vous (utilisez l'opérateur "entre" qui permet de choisir deux dates), puis cliquez sur <strong>Appliquer</strong>.</li>
+          <li>Dans la liste <strong>Ajouter</strong>, choisissez <strong>Utilisateur</strong>&nbsp;: le tableau affiche alors le total d’heures de chaque membre.</li>
+          <li>Choisissez un <strong>Détail</strong> par jours pour voir l’évolution dans le temps en plus du total sur la période.</li>
+        </ol>
+        <p>Ce tableau peut être présenté tel quel en rendez-vous. Pour en faire un graphique, cliquez sur le lien <strong>CSV</strong> à côté de «&nbsp;Format disponible&nbsp;» en bas de la page, puis ouvrez le fichier dans Excel ou un autre tableur.</p>
       </div>
 
       <div class="states" aria-label="Issue d’une US présentée en rendez-vous">
@@ -201,7 +213,7 @@
 
       <div class="callout info">
         <span class="tag">Livrable</span>
-        <p>La rétrospective est restituée sous la forme d’un <strong>PDF</strong> déposé sur Moodle.</p>
+        <p>La rétrospective est restituée sous la forme d’un <strong>PDF</strong> déposé sur Moodle avant le <strong>vendredi 22 janvier 2027 à 17h30</strong>.</p>
       </div>
     </section>
 
@@ -210,23 +222,23 @@
       <div class="sec-head">
         <div class="sec-num">✓</div>
         <h2>Récapitulatif des livrables</h2>
-        <p class="when">Tous à déposer sur Moodle</p>
+        <p class="when">Tous à déposer sur <a href="https://iutdijon.u-bourgogne.fr/mmimoodle/course/view.php?id=197#section-4">Moodle</a></p>
       </div>
 
       <div class="deliverables">
         <div class="deliv">
           <div class="ico">PDF</div>
-          <div><strong>Liste des Epics et des US</strong><span class="sub">Avant la réalisation · engagement auprès du client</span></div>
+          <div><strong>Liste des Epics et des US</strong><span class="sub">Au plus tard le vendredi 18 décembre à 17h30</span></div>
           <a class="goto" href="#epics-us">Étape 01</a>
         </div>
         <div class="deliv">
           <div class="ico">PDF</div>
-          <div><strong>Compte rendu de rendez-vous d’avancement</strong><span class="sub">Après chaque rendez-vous</span></div>
+          <div><strong>Compte rendu de rendez-vous d’avancement</strong><span class="sub">Après chaque rendez-vous soit respectivement au plus tard les vendredi 8 et 15 janvier à 17h30</span></div>
           <a class="goto" href="#rdv">Étape 03</a>
         </div>
         <div class="deliv">
           <div class="ico">PDF</div>
-          <div><strong>Rétrospective</strong><span class="sub">Une fois le projet terminé</span></div>
+          <div><strong>Rétrospective</strong><span class="sub">Une fois le projet terminé, au plus tard le vendredi 22 janvier à 17h30</span></div>
           <a class="goto" href="#retro">Étape 04</a>
         </div>
       </div>
